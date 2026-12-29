@@ -48,10 +48,22 @@
 - 出现在“PCT 专利、PCT 申请、PCT 途径”中 → **Patent Cooperation Treaty**。
 - 如果仍不确定，保留原句或截图；不要只凭三个字母就给全文定意。
 
-## 写作提醒
+## 如何避免混淆
 
-- 第一次出现时写全称并注明缩写，例如“Point Cloud Transformer (PCT)”或“principal component transform (PCT)”，避免读者误解。
-- 三种含义不能混用：一个是**深度学习网络架构**，一个是**多波段图像变换**，一个是**雷达遥感成像/反演技术**。
+- **把缩写和全称、语境绑定**：不要单独记“PCT = 某个意思”，而要记“领域 + 英文全称 + 用途”。
+- **首次出现写全称**：中文写作可用“中文全称（英文全称，缩写）”，例如“主成分变换（principal component transform, PCT）”；摘要、正文、图题和表题是否要分别定义缩写，按目标期刊要求处理，原则是让每处都能独立读懂。
+- **同一篇论文中，一个缩写尽量只绑定一个概念**。如果确实要同时讨论多个含义，避免用裸 PCT 指代其中任何一个，改用描述性名称：
+  - 点云 Transformer（Point Cloud Transformer）
+  - 主成分变换（principal component transform）
+  - 极化相干层析（polarization coherence tomography）
+
+  如果为了排版必须设临时记号，可以在文中明确定义（例如用下标区分），但它们不是国际通用缩写，不能省掉定义。
+- **标题、页标题、图题和表题少用裸缩写**：例如“PCT 在遥感中的应用”不如写成“点云 Transformer 在遥感点云中的应用”或“主成分变换在高光谱遥感中的应用”清楚。
+- **缩写表里写清本稿含义**：同一缩写出现多个含义时，分行列出或加备注“本稿指……”，不要只列一个 PCT 了事。
+- **提到别人的工作时保留语境**：写“Guo 等的点云 Transformer（Point Cloud Transformer, PCT）”，不要因为两篇论文都写 PCT，就暗示它们说的是同一类方法。
+- **检索时不要只搜 PCT**：加上带引号的全称和领域词，例如 `"Point Cloud Transformer"`、`"principal component transform" remote sensing`、`"polarization coherence tomography" PolInSAR`；只搜三字母缩写会混入大量无关结果。
+- **代码、文件和笔记用全称命名**：例如 `pointcloud_transformer`、`principal_component_transform`，少用含义不明的 `pct.py`、`pct_model`；如果必须缩写，要在 README 或注释里写清楚。
+- **自查**：如果一段话单独拿出来，读者无法只凭上下文判断这个 PCT 指哪一个，就应该改成全称或加领域限定。三种含义本身也要分清：一个是**深度学习网络架构**，一个是**多波段图像变换**，一个是**雷达遥感成像/反演技术**。
 
 ## 相关
 
